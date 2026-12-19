@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex" />
 <meta name="referrer" content="no-referrer" />
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://images.unsplash.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" />
-<title>IMPASTO POS</title>
+<title>Books & Beans Cafe</title>
 <link rel="icon" type="image/png" href="assets/Logo2.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -118,7 +118,7 @@
   <div class="invbar">
     <input class="srch" id="oSearch" type="search" placeholder="Search invoice #, customer, table, cashier…" aria-label="Search invoices" />
     <div class="tabs" id="oTypes"><button data-t="All" class="on">All</button><button data-t="Dine-in">Dine-in</button><button data-t="Takeaway">Takeaway</button><button data-t="Delivery">Delivery</button></div>
-    <select id="oPay" aria-label="Payment method"><option value="All">All payments</option><option value="Cash">Cash</option><option value="Card">Visa</option><option value="Online">Transfer</option><option>Split</option></select>
+    <select id="oPay" aria-label="Payment method"><option value="All">All payments</option><option value="Cash">Cash</option><option value="UPI">UPI</option><option value="Online">Transfer</option><option>Split</option></select>
   </div>
   <div class="invwrap"><div class="invgrid" id="invGrid"></div></div>
 </section>
@@ -253,7 +253,7 @@
   <h2>Take payment</h2>
   <div class="big" id="payTot"></div>
   <div class="seg" id="methods">
-    <button data-m="Cash" class="on">Cash</button><button data-m="Card">Visa</button><button data-m="Online">Transfer</button><button data-m="Split">Split</button>
+    <button data-m="Cash" class="on">Cash</button><button data-m="UPI">UPI</button><button data-m="Online">Transfer</button><button data-m="Split">Split</button>
   </div>
   <div id="cashBox">
     <label for="tender">Cash received</label>
