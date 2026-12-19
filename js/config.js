@@ -1,6 +1,6 @@
 /* Impasto POS — Business settings (defaults) */
 var CONFIG = {
-  name: "IMPASTO",
+  name: "Books & Beans Cafe",
   currency: "₹",
   taxRate: 0.0,        // 14% VAT
   taxLabel: "VAT",
